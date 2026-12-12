@@ -1,6 +1,6 @@
 # Wariant A – Rytuał Vesny (Samus)
 
-Część zbioru [[AKT_3/UcieczkaZKur-Nu-Gi-A/UcieczkaZKur-Nu-Gi-A|Ucieczka z Kur-Nu-Gi-A]].
+Część zbioru [[AKT_3/UcieczkaZKur-Nu-Gi-A/UcieczkaZKur-Nu-Gi-A|Ucieczka z Kur-Nu-Gi-A]]. **Ścieżka 3** [[AKT_3/UcieczkaZKur-Nu-Gi-A/BitwaWMiasteczku|Bitwy w miasteczku]] – scena rozgrywa się, gdy **zegar rytuału** zostanie zapełniony. Prowadzi do zakończenia [[AKT_3/UcieczkaZKur-Nu-Gi-A/Zakończenia/RytuałUdany|Rytuał udany]].
 
 ## Sytuacja wyjściowa
 
@@ -46,6 +46,18 @@ Wszyscy obecni odczuwają **niewyobrażalny ból**. Ci, którzy go nie wytrzymuj
 
 Nad polem bitwy widać postać, która trzyma Vesnę jak **marionetkę**: w fazie ogrodu to **piękny anioł** na **złotych nitkach**, w fazie cmentarza – **ogromny demon** na **nitkach pajęczych**.
 
+### 6. Zerwane nitki
+
+Gdy demon zostaje trafiony magicznym pociskiem (przez bohaterów albo przez Runiarza), **nitki pękają**, a Vesna **spada na ziemię**. Przemiany ustają, niebo gaśnie, czarne kałuże wsiąkają w ziemię.
+
+Po rytuale **cały magitech w mieście jest zniszczony** – perły pęknięte, urządzenia martwe, [[AKT_3/UcieczkaZKur-Nu-Gi-A/WalkaUBokuCereńskiejMaszyny|cereńska maszyna]] zamarła w miejscu.
+
+### 7. Las
+
+Po długiej scenie bohaterowie zostają **przeniesieni do lasu**. Tam odnajduje ich **porucznik [[NPCs/CohorsObscura|Thorn]]** wraz z **[[AKT_3/NPCs/ZakonBiałejRóży|Zakonem Białej Róży]]** i zabiera ich do **szpitala**.
+
+Dalszy ciąg – zob. [[AKT_3/UcieczkaZKur-Nu-Gi-A/Zakończenia/RytuałUdany|Zakończenie: Rytuał udany]].
+
 ---
 
 ## Notatki dla Mistrza Gry
@@ -68,6 +80,8 @@ Nad polem bitwy widać postać, która trzyma Vesnę jak **marionetkę**: w fazi
 
 **Notatka – Co poszło nie tak z rytuałem**: Vesna miała **wybrakowany egzemplarz** *Kur-Nu-Gi-A: Baśnie i Mity* (zob. [[AKT_3/LosoweSpotkania/Kur-Nu-Gi-A/LaboratoriumFordo|Laboratorium Fordo]]). Wariant można powiązać z tym, **czy dostała brakujący rozdział** – od graczy albo od Fordo – i czy był on prawdziwy. Rytuał odprawiony w desperacji, bez równonocy i bez kompletu wiedzy, to naturalne wytłumaczenie katastrofy.
 
-**Notatka – Do rozpisania**: Droga do tej sceny (jak upada miasteczko, dlaczego zostają tylko te dwie grupy); gdzie w tej chwili są bohaterowie i co stanowi o ich ocaleniu; co pozostaje po przerwaniu rytuału – czy Vesna przeżywa, czy przemiana świata jest trwała, czy Samus odchodzi; jak z tego miejsca zaczyna się właściwa **ucieczka**.
+**Notatka – Droga do sceny**: Zob. [[AKT_3/UcieczkaZKur-Nu-Gi-A/BitwaWMiasteczku|Bitwa w miasteczku]] – bohaterowie trafiają tu przez obronę zegara rytuału (start **4/12**) albo przez [[AKT_3/UcieczkaZKur-Nu-Gi-A/WalkaUBokuCereńskiejMaszyny|cereńską maszynę]] (start **8/12**).
+
+**Notatka – Do rozstrzygnięcia**: **Co przenosi bohaterów do lasu**; czy przemiana świata jest trwała; czy Samus odchodzi.
 
 #akt3 #finał #vesna #nefilim #samus #roboczy

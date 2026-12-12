@@ -5,11 +5,11 @@
 
 ## Co się stało
 
-Jedna z drużyn wysłanych przez **[[AKT_3/NPCs/ZakonCzerwonejRóży|Zakon Czerwonej Róży]]** („Czeru") przyniosła informację, że w **[[Świat/KompleksKur-Nu-Gi-A|mieście w podziemnym kompleksie]]** spotkano **mówiącego [[Lokacje/Katakumby|człowieka-zegarka]]**.
+Jedna z drużyn wysłanych przez **[[AKT_3/NPCs/ZakonCzerwonejRóży|Zakon Czerwonej Róży]]** („Czeru") przyniosła informację, że w **[[Świat/KompleksKur-Nu-Gi-A|mieście w podziemnym kompleksie]]** odnaleziono **ogromną perłę energetyczną** o średnicy około **pół metra**.
 
-Konstrukt przedstawił się jako **Majordomus Króla Kur-Nu-Gi-A**. Człowieka-zegarka **zabito**, lecz jego ciała **nie wydobyto**. Jest **pięknie zdobione złotem i klejnotami**, a w piersi ma **ogromną perłę energetyczną**.
+Perła waży około **160 kg**. Drużyna **nie była w stanie jej wydobyć** – ciężar, ciasne przejścia i zagrożenia po drodze sprawiają, że do jej transportu potrzebny jest **zorganizowany oddział**, a nie kilkuosobowa ekipa.
 
-**Notatka – Majordomus a bajka o śpiącym królu**: Konstrukt mówiący o sobie jako o **słudze Króla** to bezpośrednie potwierdzenie **bajki o śpiącym królu** z księgi *Kur-Nu-Gi-A: Baśnie i Mity* (zob. [[AKT_3/LosoweSpotkania/Kur-Nu-Gi-A/LaboratoriumFordo|Laboratorium Fordo]]). Jeśli drużyna czytała bajkę, **powinna to złożyć sama** – nikt jej tego nie tłumaczy.
+**Notatka – Waga perły**: Przyjęto gęstość zbliżoną do szkła (ok. 2,5 g/cm³). Kula o średnicy 50 cm ma objętość ok. 65 litrów, co daje **ok. 155–170 kg**. Na płaskim terenie kilku ludzi z noszami uniesie ją bez trudu; problemem jest **droga** – schody, szczeliny, windy i walka po drodze.
 
 ## Wymarsz
 
@@ -29,51 +29,140 @@ Do kompleksu zjeżdża się **windami**.
 
 Na sporym placu dochodzi do **starcia dwóch armii: Cohors Mortis kontra Czeru**.
 
-Armią **Cohors Mortis** dowodzi **dwóch [[Frakcje/Nefilim|Nefilim]]: Czempion i [[AKT_3/LosoweSpotkania/Kur-Nu-Gi-A/ReiverZCohorsMortis|Reiver]]**. Reiver jest **wycofany** – obserwuje bitwę, zanim się do niej włączy.
+Armią **Cohors Mortis** dowodzi **dwóch [[Frakcje/Nefilim|Nefilim]]: Czempion i [[AKT_3/LosoweSpotkania/Kur-Nu-Gi-A/ReiverZCohorsMortis|Reiver]]**. Czempion prowadzi siły na placu, a **Reiver** dowodzi jednym z oddziałów flankujących (zob. **Lokacja 3**).
+
+### Pułapka
+
+Siły, które Czeru widzą na placu, to **tylko około jednej trzeciej armii Cohors Mortis**, prowadzonej przez **Czempiona**. Ich zadaniem jest **odwrócić uwagę** – reszta oddziałów zachodzi Czeru **od flanek**.
+
+Bohater, który **wysoko zda test rozejrzenia się** (trudny, ok. 16+ na INS + INS), dostrzega **ruch na skrzydłach** i może zorientować się, że armia Czeru jest **flankowana**.
+
+**Notatka – Co widzi Ejdolon**: Ejdolon widzi przed sobą **przeciwnika wyraźnie słabszego liczebnie** i jest przekonany, że **pokona go z łatwością**. Ostrzeżenie o flankach może zostać przez niego **zlekceważone** – to MG rozstrzyga, jak dowódca zareaguje na słowa bohaterów.
 
 ### Wyzwanie
 
-Bitwa zaczyna się od **wyzwania rzuconego przez Czempiona Cohors Mortis**: niech Czeru wyślą swojego czempiona do **walki jeden na jednego**, a **zwycięzca bierze złote truchło**.
+Bitwa zaczyna się od **wyzwania rzuconego przez Czempiona Cohors Mortis**: niech Czeru wyślą swojego czempiona do **pojedynku jeden na jednego**, a **zwycięzca bierze perłę**.
 
-Czeru **nie są do tego przekonani**, lecz przed szereg wychodzi **[[AKT_3/NPCs/SmoczyJeźdźcy|Nimwen]]** i podejmuje wyzwanie, krzycząc, że **zdrajcy [[Ceren]] odpłacą za swoje występki**.
+**Nikt z Czeru nie wychodzi przed szereg.** Ejdolon uważa, że pojedynek jest zbędny – ma przewagę liczebną i zamierza po prostu zmiażdżyć przeciwnika. Nikt w szeregach nie podejmuje rękawicy.
 
-### Pojedynek
+**Wyzwanie może przyjąć jeden z bohaterów.**
 
-Dochodzi do krótkiego pojedynku:
+### Pojedynek (opcjonalny)
 
-> Nimwen dobyła swojej jednoręcznej kuszy i wystrzeliła w stronę Czempiona kilkanaście **ostrych jak brzytwa shurikenów**. Czempion zasłonił się ręką, a pociski w większości **odbiły się od ciężkiego pancerza** – kilka wbiło się w płyty i ekwipunek. Czempion dobył pistoletu i w trakcie szarży **strzelił dwukrotnie**; kule rozbiły się o **perłowe pole ochronne** Nimwen. Następnie wojownicy zwarli się w krwawej walce.
+Pojedynek toczy się **do pierwszej krwi**, w formie **rzutów przeciwstawnych do dwóch wygranych**. Czempion jest przeciwnikiem znacznie przewyższającym bohaterów – **szansa na wygranie całego pojedynku wynosi ok. 10–15%**.
 
-**Mistrz Gry rzuca kością.**
+- **Wygrana bohatera** to **najlepsze możliwe zakończenie tej sceny**.
+- **Przegrana** kończy się pierwszą krwią bohatera, nie jego śmiercią. **Ejdolon i tak zamierza walczyć** – wynik pojedynku nie powstrzymuje ataku.
 
-> Nimwen **za bardzo polegała na swoim polu ochronnym** i pozwoliła, by drugie ostrze zamiast odbić się od tarczy **wbiło się w nią** i zadało śmiercionośną ranę. Wojowniczka padła, a Czempion **odciął jej głowę**, po czym podniósł ją i pokazał wszystkim zgromadzonym.
-
-**Niezależnie od wyniku rzutu – Nimwen przegrywa.**
-
-**Notatka – Rzut jest teatrem**: Kość służy wyłącznie **napięciu**; wynik nie zmienia finału. MG rzuca **jawnie**, żeby gracze uwierzyli, że stawka jest otwarta. Zmienić może się **sposób** śmierci Nimwen, nie sam fakt.
+**Notatka – Do rozstrzygnięcia**: Co dokładnie daje wygrana – czy Cohors Mortis **dotrzymuje słowa** i oddaje perłę, czy flankujące oddziały i tak uderzają, a zwycięstwo daje Czeru jedynie **przewagę moralną** i czas na przegrupowanie.
 
 ### Atak
 
-**Ejdolon postanawia nie oddawać skarbu** i wydaje **komendę do ataku**.
+Ejdolon wydaje **komendę do ataku**. Armie zwierają się, a **siły flankujące Cohors Mortis uderzają w skrzydła Czeru**. Bitwa rozpada się na **trzy odcinki**, rozgrywane jako **jedna duża scena z trzema lokacjami**.
 
-Armie zwierają się. Następuje **trudna walka** złożona z **kozich komand** i graczy.
+---
 
-### Scena – Operos i Czempion
+## Bitwa – zasady sceny
 
-W trakcie walki:
+### Limit i zegary
 
-**[[AKT_3/NPCs/TesporoMendursOperosO|Operos]]** walczy z **kilkoma kozami naraz i wygrywa**. Jego umiejętności **nie są przesadzone** – jest po prostu **mistrzem**.
+- Bitwa trwa **maksymalnie 12 tur**.
+- Każda lokacja ma własny **zegar 8-segmentowy**. **Jeden segment** wypełnia się za każdym razem, gdy jeden z przeciwników straci **połowę swoich PŻ**; każdy przeciwnik daje więc maksymalnie **2 segmenty**.
+- Cel w lokacji zostaje osiągnięty przy **6 z 8 segmentów** – w praktyce trzeba **zabić 3 z 4 przeciwników**.
+- Lokacja, której zegar nie zostanie zapełniony w limicie tur, jest **przegrana**.
 
-Czempion to zauważa. **Kończy walkę z [[NPCs/Dornan|Dornanem]]** – rycerz leży na ziemi i **krzyczy, gdy jego czaszkę zgniata pancerny but Czempiona**.
+### Przeciwnicy
 
-Czempion atakuje Operosa. Ten **broni się, ale jest na straconej pozycji** – nie ma dość siły, by jednocześnie parować ciosy potężnego miecza i wyprowadzać ataki. Zostaje **poważnie raniony magitechowym ostrzem** i upada.
+W każdej lokacji walczy **identyczny oddział** Cohors Mortis:
 
-Czempion **szuka nowego godnego przeciwnika**.
+| Przeciwnik | Rola |
+|---|---|
+| **Koza oficer** | Nie atakuje. Oddaje swoje akcje pozostałym, dopóki ma to sens. |
+| **Koza z mieczem łańcuchowym** | Główna siła ofensywna oddziału. |
+| **Koza z tarczą** ×2 | Osłona oddziału. |
 
-**Notatka – To jest chwila graczy**: Scena kończy się na tym, że Czempion **rozgląda się za kolejnym celem** – po tym, jak na oczach drużyny zabił Dornana i powalił mistrza miecza. MG powinien **zatrzymać się dokładnie tutaj** i pozwolić graczom zdecydować, czy chcą zostać zauważeni.
+Oddziały walczą **defensywnie** – ich zadaniem jest utrzymać pozycję, a nie rozbić przeciwnika.
 
-**Notatka – Operos wbrew sobie**: Profil Tespora to **tchórzostwo przebrane za elegancję** – *„nigdy nie jest w kadrze, kiedy ktoś ginie"* (zob. [[AKT_3/NPCs/TesporoMendursOperosO|jego karta]]). Tutaj **staje do walki i przegrywa na oczach wszystkich**. MG powinien zdecydować, czy to **złamanie wzorca** (moment, w którym Tesporo wreszcie nie ucieka – i płaci za to), czy przeciwnie: bronił się, bo **nie było dokąd uciec**. Obie wersje działają, ale znaczą coś zupełnie innego.
+**Notatka – Wyzwalanie ataków specjalnych**: Ataki specjalne [[Frakcje/Nefilim|Nefilim]] z danej lokacji (Czempion, weteran z tarczą, weteran z młotem) **uruchamia atak na oficera** – albo decyzja MG, gdy scena tego wymaga.
 
-### Zwrot akcji
+**Notatka – Statystyki**: Do uzupełnienia – PŻ, obrona i ataki kóz (oficer, miecz łańcuchowy, tarcza).
+
+### Akcje specjalne bohaterów
+
+- **Przemieszczenie** – bohater przechodzi do innej lokacji. Jest traktowany tak, jakby w nowej lokacji wykonał akcję **Obrona**.
+- **Szarża** – bohater przechodzi do innej lokacji i może od razu wykonać **dowolną akcję**; jeśli jest to test, otrzymuje **−4** do wyniku.
+
+---
+
+## Lokacja 1 – Grupa Czempiona
+
+**Tutaj zaczynają bohaterowie.** Walczą u boku **[[AKT_3/NPCs/TesporoMendursOperosO|Tespora]]** przeciwko oddziałowi prowadzonemu przez **Czempiona**.
+
+**Przeszkadzajka – Czempion**: Czempion **nie jest przeciwnikiem**, tylko **wydarzeniem sceny**. Może **zablokować dowolny atak wręcz** wymierzony w jego oddział, a następnie wyprowadzić cios – **przy trafieniu zadaje 20 obrażeń**.
+
+### Przegrana
+
+Tesporo zostaje **powalony przez kozy**.
+
+### Wygrana
+
+Oddział zostaje rozbity, a **Tesporo staje do walki z Czempionem**:
+
+> Czempion zauważa mistrza miecza, który przed chwilą pokonał kilka kóz naraz. **Kończy walkę z [[NPCs/Dornan|Dornanem]]** – rycerz leży na ziemi i **krzyczy, gdy jego czaszkę zgniata pancerny but Czempiona**. Następnie rusza na Operosa. Ten **broni się, ale jest na straconej pozycji** – nie ma dość siły, by jednocześnie parować ciosy potężnego miecza i wyprowadzać ataki.
+
+**Notatka – Operos wbrew sobie**: Profil Tespora to **tchórzostwo przebrane za elegancję** – *„nigdy nie jest w kadrze, kiedy ktoś ginie"* (zob. [[AKT_3/NPCs/TesporoMendursOperosO|jego karta]]). Tutaj **staje do walki na oczach wszystkich**. MG powinien zdecydować, czy to **złamanie wzorca** (moment, w którym Tesporo wreszcie nie ucieka), czy przeciwnie: bronił się, bo **nie było dokąd uciec**.
+
+### Los Tespora
+
+Niezależnie od wyniku lokacji Tesporo **zostaje ciężko ranny** i **może zginąć**.
+
+- **Bohaterowie ratują Tespora** – przeżywa i może udzielić **dodatkowych informacji o [[Frakcje/Nefilim|Nefilim]]**.
+- **Bohaterowie go nie ratują** – Tesporo umiera. W trakcie konania chce przekazać **Suzu swój miecz**, prosi, by oddała go jego **córce Melikce**, i wyznaje, że to on **zabił Huberta Lupusa** (zob. scena *Ostatnia wola* w [[AKT_3/NPCs/TesporoMendursOperosO|karcie Tespora]]).
+
+**Notatka – Do rozstrzygnięcia**: Czy śmierć [[NPCs/Dornan|Dornana]] pozostaje w scenie.
+
+## Lokacja 2 – Baron kontra weteran z tarczą
+
+**[[AKT_2/NPCs/GrupaBarona|Baron Kaspar Velaren]] i jego ludzie** walczą z oddziałem prowadzonym przez **weterana z tarczą**.
+
+**Przeszkadzajka – Weteran z tarczą**: Może **zablokować jeden atak**, po czym kontratakuje – **przy trafieniu zadaje 15 obrażeń i nakłada stan Roztrzęsiony**.
+
+| Wynik | Skutek |
+|---|---|
+| **Wygrana** | Baron **przeżywa** i pozostaje w kampanii jako pracodawca drużyny. |
+| **Przegrana** | Baron **ginie**. Jego ludzie oskarżają bohaterów o **niedopełnienie obowiązków**, a po bitwie drużyna trafia **do aresztu** – chyba że wstawi się za nią Ejdolon (zob. **Lokacja 3**). |
+
+**Notatka – Ishara zrzuca winę**: Po śmierci barona **[[NPCs/Ishara|Ishara]]** chroni przede wszystkim siebie. Wykorzystuje swoją pozycję **doświadczonej poszukiwaczki przygód**, aby **wina spadła na bohaterów**.
+
+## Lokacja 3 – Ejdolon kontra weteran z młotem i Reiver
+
+**Lord Komandor Ejdolon** walczy z oddziałem prowadzonym przez **weterana z młotem**, wspieranym przez **[[AKT_3/LosoweSpotkania/Kur-Nu-Gi-A/ReiverZCohorsMortis|Reivera]]**.
+
+**Przeszkadzajka – Weteran z młotem**: Wyprowadza **atak obszarowy**. Każdy bohater w lokacji wykonuje **podwójny test**:
+
+- **10+** – bohater **nie otrzymuje 10 obrażeń**;
+- **7+** – bohater **nie traci swojej tury**.
+
+| Wynik | Skutek |
+|---|---|
+| **Wygrana** | Ejdolon **przejmuje perłę**, a rycerze odnoszą **zwycięstwo**. Ejdolon **wstawia się za bohaterami** – nawet jeśli baron zginął, drużynę nie spotykają żadne konsekwencje. Sugeruje też, że **wypłaci bohaterom nagrodę**, którą za pomoc miał otrzymać baron. |
+| **Przegrana** | Ejdolon **ginie**, a **perła przepada**. Śmierć Ejdolona praktycznie **eliminuje [[AKT_3/NPCs/ZakonCzerwonejRóży|Zakon Czerwonej Róży]] z gry**. |
+
+**Notatka – Rola Reivera**: Do rozstrzygnięcia – czy Reiver ma własną przeszkadzajkę, czy walczy jako dodatkowy przeciwnik poza zegarem.
+
+## Zakończenia
+
+| Lokacja | Wygrana | Przegrana |
+|---|---|---|
+| **1 – Czempion** | Tesporo staje do walki z Czempionem | Tesporo powalony przez kozy |
+| **2 – Baron** | Baron żyje, kontynuuje swoją rolę | Baron ginie; bohaterowie oskarżeni i aresztowani |
+| **3 – Ejdolon** | Perła dla Czeru; Ejdolon chroni bohaterów i oferuje nagrodę barona | Ejdolon ginie, perła przepada; Zakon Czerwonej Róży wypada z gry |
+
+Niezależnie od wyniku lokacji 1 **Tesporo może zginąć** – jego los zależy od tego, czy bohaterowie go uratują (zob. *Los Tespora*).
+
+**Notatka – Najgorszy scenariusz**: Przegrana w lokacjach 2 i 3 jednocześnie oznacza, że **nikt nie wstawi się za bohaterami** – baron nie żyje, Ejdolon nie żyje, a Ishara ma wolną rękę.
+
+## Zwrot akcji
 
 Bitwa kończy się **nagle**. Gdzieś w oddali następuje **seria wybuchów i grzmotów**. **Pioruny uderzają w sufit.** Cohors Mortis **zaczyna się wycofywać** – ich **obóz jest właśnie atakowany**.
 

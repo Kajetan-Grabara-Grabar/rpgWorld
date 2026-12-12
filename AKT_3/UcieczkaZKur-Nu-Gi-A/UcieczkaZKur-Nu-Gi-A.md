@@ -6,16 +6,24 @@ Zbiór pomysłów na **końcówkę Aktu 3**. Punkt wyjścia: podziemia [[Świat/
 
 Notatka ma charakter roboczy. Warianty są spisywane **od końca** – najpierw obraz finału, potem droga, która do niego prowadzi.
 
-## Warianty
+## Struktura finału
 
-| Wariant | Finał | Stan |
-|---|---|---|
-| **A** | [[AKT_3/UcieczkaZKur-Nu-Gi-A/WariantA_RytuałVesny\|Rytuał Vesny – Samus]] | Spisany finał; brak drogi dojścia |
+Mapa: [[AKT_3/UcieczkaZKur-Nu-Gi-A/MapaFinału.canvas|Mapa finału]].
+
+| Etap | Plik |
+|---|---|
+| Wstęp i walka 1 | [[AKT_3/UcieczkaZKur-Nu-Gi-A/BitwaWMiasteczku\|Bitwa w miasteczku]] |
+| Ścieżka 1 | [[AKT_3/UcieczkaZKur-Nu-Gi-A/ŚcieżkaUcieczki\|Ucieczka]] |
+| Ścieżka 2 | [[AKT_3/UcieczkaZKur-Nu-Gi-A/WalkaUBokuCereńskiejMaszyny\|Walka u boku cereńskiej maszyny]] |
+| Ścieżka 3 | [[AKT_3/UcieczkaZKur-Nu-Gi-A/WariantA_RytuałVesny\|Rytuał Vesny – Samus]] |
+| Zakończenie | [[AKT_3/UcieczkaZKur-Nu-Gi-A/Zakończenia/RytuałUdany\|Rytuał udany]] |
+| Zakończenie | [[AKT_3/UcieczkaZKur-Nu-Gi-A/Zakończenia/Porażka\|Porażka – ratunek Heliosa]] |
+| Zakończenie | [[AKT_3/UcieczkaZKur-Nu-Gi-A/Zakończenia/Ucieczka\|Ucieczka]] |
 
 ---
 
 ## Notatki dla Mistrza Gry
 
-**Notatka – Do rozpisania**: Co uruchamia ucieczkę (zegar równonocy jesiennej, przerwanie rytuału, plan [[AKT_3/NPCs/CohorsVigilis|Fordo]]); dokąd uciekają bohaterowie i czym (flota [[AKT_3/NPCs/WyprawaLadyVesny|Vesny]], korsarze, Tylne Wejście); kolejne warianty finału.
+**Notatka – Do rozpisania**: Otwarte pytania zebrane są w [[AKT_3/UcieczkaZKur-Nu-Gi-A/BitwaWMiasteczku|Bitwie w miasteczku]] oraz w notatkach poszczególnych plików.
 
 #akt3 #finał #roboczy
