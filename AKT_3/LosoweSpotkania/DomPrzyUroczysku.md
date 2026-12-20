@@ -8,15 +8,16 @@ Okolica jest **rzadko odwiedzana**, dlatego rodzina żyje **półdziko**, z dala
 
 ## Mieszkańcy
 
-| Imię | Kim jest | Opis |
-|------|----------|------|
-| **Saelwen** | Matka | **Kapłanka i opiekunka uroczyska**. Zna się na **medycynie**. |
-| **Tharion** | Ojciec | **Leśniczy**. |
-| **Caleth** | Najstarszy syn | Wdał się w ojca. **Obserwuje rozdroże** i zaczepia przejezdnych. |
-| **Ilmara** | Córka | – |
-| **Faelin** | Syn | – |
-| **Nessa** | Córka | – |
-| **Tavi** | Najmłodszy syn | – |
+| Imię        | Kim jest       | Opis                                                             |
+| ----------- | -------------- | ---------------------------------------------------------------- |
+| **Saelwen** | Matka          | **Kapłanka i opiekunka uroczyska**. Zna się na **medycynie**.    |
+| **Tharion** | Ojciec         | **Leśniczy**.                                                    |
+| **Caleth**  | Najstarszy syn | Wdał się w ojca. **Obserwuje rozdroże** i zaczepia przejezdnych. |
+| **Ilmara**  | Córka          | –                                                                |
+| **Faelin**  | Syn            | –                                                                |
+| **Nessa**   | Córka          | –                                                                |
+| **Tavi**    | Najmłodszy syn | –                                                                |
+| **Maerith** | Babka          | **Zmarła** jakiś czas temu. Rodzina nadal ją **wspomina**. Była **kapłanką Morkai**; jej córka miała ją zastąpić, lecz nie podniosła chopesza (zob. [[AKT_3/Sesja8/Sesja8\|Sesja 8]]). |
 
 ## Dzieci
 

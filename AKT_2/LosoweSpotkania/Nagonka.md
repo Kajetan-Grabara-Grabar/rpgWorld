@@ -6,7 +6,7 @@ Przed [[TawernaPrzedBramą|tawerną przed bramą Kis-Amiry]] (lub na dowolnym mi
 
 ## Obwieszczenie gońca
 
-> *„Obywatele i Obywatelki Kis-Amiry, słuchajcie uważnie słów swego pana i władcy, Aziru-Kesha, Króla Kis-Amiry, Lorda Nazury, Suzerena Esmiru, Władcy Semru i Galmiru!*
+> *„Obywatele i Obywatelki Kis-Amiry, słuchajcie uważnie słów swego pana i władcy, Aziru-Kesha, Króla Kis-Amiry, Lorda Nazury, Władcy Semru i Galmiru!*
 >
 > *Z północy dotarły do nas straszne wieści. Królestwo Ceren zostało obalone przez plugawą czarownicę Galatheę i jej piekielne sługi. Czarownica nie nasyciła się jednym miastem i ruszyła na nas. Jej siły splugawiły średnią Kis-Amirę, dokonując tchórzliwego, terrorystycznego zamachu na nas – prawych obywateli.*
 >
@@ -38,7 +38,7 @@ Propaganda przedstawia Pentagram jako wszechmocnego sprawcę zamachu. **W rzeczy
 
 **Notatka – Propaganda: „Demon Morkai"**: To **świadome zniekształcenie**. [[AKT_2/Lokacje/ZłaCzarownica|Morkai]] jest w rzeczywistości **boginią**, a jej runy mają moc leczniczą i ochronną (chronią dzieci z [[Janowice|Janowic]], blokują wezwanie kompleksu). Reżim Aziru-Kesha **demonizuje Morkai** i zrównuje jej znaki z symbolem [[Pentagram|Pentagramu]], by podsycić histerię i usprawiedliwić czystkę. Gracze, którzy znają prawdziwą naturę run Morkai (np. po wątku Janowic/Lary), mogą **przejrzeć kłamstwo** – a zarazem zrozumieją, jak groźna jest teraz nagonka dla każdego noszącego pentagram lub kamienie Morkai.
 
-**Notatka – Tytulatura i jej przesada**: Pełna tytulatura (*Lord Nazury, Suzeren Esmiru, Władca Semru i Galmiru*) podkreśla ekspansywną politykę Aziru-Kesha. Uwaga na **Esmir**: w relacji [[SpotkanieZeSłowikiem|Słowika]] miasto to zachowuje **neutralność i niezależność**, więc tytuł „Suzeren Esmiru" jest raczej **propagandowym roszczeniem** niż faktem. To kolejny subtelny sygnał, że obwieszczenie miesza prawdę z pychą i manipulacją.
+**Notatka – Tytulatura i jej przesada**: Pełna tytulatura (*Lord Nazury, Władca Semru i Galmiru*) podkreśla ekspansywną politykę Aziru-Kesha. To kolejny subtelny sygnał, że obwieszczenie miesza prawdę z pychą i manipulacją.
 
 **Notatka – Aresztowany karczmarz**: Skoro zatrzymania są **ciche i wymierzone w konkretnych członków**, karczmarz **najpewniej naprawdę był agentem [[Pentagram|Pentagramu]]** (np. nosił dyskretny pentagram, którego gracze mogli wcześniej nie zauważyć) – korona zabiera go po informacje, nie na pokaz. MG może też zostawić cień wątpliwości (pomyłka, donos), ale domyślnie to **celowy pickup**, nie przypadkowa ofiara. Jeśli gracze bywali w [[TawernaPrzedBramą|tawernie]], dyskretne zniknięcie znajomej twarzy ma większą wagę.
 

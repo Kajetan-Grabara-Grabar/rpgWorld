@@ -61,7 +61,12 @@ To **walka-sztuczka**: krótka, służy jako otwarcie sceny.
 
 ### Pomoc z zewnątrz
 
-Bohaterowie słyszą rozmowę **NPC-ów**. Jeden z nich biegnie **na piętro, do zbrojowni**, po porządny sprzęt, walczy po drodze z innymi opętanymi i **zrzuca ekwipunek na podłogę w zasięgu bohaterów**.
+Bohaterowie słyszą rozmowę **Fordo i Reivera**. Nefilim rozdzielają się:
+
+- **[[AKT_3/NPCs/CohorsVigilis|Fordo]]** biegnie **uruchomić [[AKT_3/UcieczkaZKur-Nu-Gi-A/WalkaUBokuCereńskiejMaszyny|cereńską maszynę]]**.
+- **[[AKT_3/LosoweSpotkania/Kur-Nu-Gi-A/ReiverZCohorsMortis|Reiver]]** biegnie **na piętro, do zbrojowni**, po porządny sprzęt, walczy po drodze z innymi opętanymi i **zrzuca ekwipunek na podłogę w zasięgu bohaterów**.
+
+W następnej scenie Reiver zostaje **napadnięty przy drzwiach przez dwóch opętanych** i wdaje się z nimi w **walkę wręcz**.
 
 Wśród zrzuconego sprzętu są **magitechowe pistolety** (w duchu pistoletów plazmowych). **Zabijają opętaną natychmiast.**
 
@@ -100,6 +105,8 @@ Zegar wypełnia się szybciej niż zegar ucieczki: pomocą w inkantacji, walką 
 | [[AKT_3/UcieczkaZKur-Nu-Gi-A/Zakończenia/RytuałUdany\|Rytuał udany]] | Zegar Vesny zapełniony, rytuał przerwany po fazie Samusa |
 | [[AKT_3/UcieczkaZKur-Nu-Gi-A/Zakończenia/Porażka\|Porażka – ratunek Heliosa]] | Wszyscy bohaterowie wyeliminowani, na dowolnej ścieżce |
 | [[AKT_3/UcieczkaZKur-Nu-Gi-A/Zakończenia/Ucieczka\|Ucieczka]] | Zegar ucieczki zapełniony |
+
+Skutki dla Aktu 4: [[AKT_3/UcieczkaZKur-Nu-Gi-A/Zakończenia/Następstwa|Następstwa finału]].
 
 Mapa całego finału: [[AKT_3/UcieczkaZKur-Nu-Gi-A/MapaFinału.canvas|Mapa finału]].
 
@@ -150,6 +157,5 @@ Elfka w wieku ok. **17–18 lat**, dość **dziecinna i niedojrzała**. Gracz **
 3. Imię księżniczki i jej ojciec.
 4. Statystyki zwykłych przeciwników w walce 2.
 5. Dokładne zasady wypełniania zegarów (ile segmentów za jaką akcję).
-6. Czy NPC-e podsłuchani przez bohaterów i ten, który biegnie do zbrojowni, to Fordo i Reiver, czy ktoś inny.
 
 #akt3 #finał #skaraby #nefilim #roboczy

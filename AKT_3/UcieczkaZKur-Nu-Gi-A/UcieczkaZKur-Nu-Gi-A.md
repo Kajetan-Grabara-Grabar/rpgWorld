@@ -19,6 +19,7 @@ Mapa: [[AKT_3/UcieczkaZKur-Nu-Gi-A/MapaFinału.canvas|Mapa finału]].
 | Zakończenie | [[AKT_3/UcieczkaZKur-Nu-Gi-A/Zakończenia/RytuałUdany\|Rytuał udany]] |
 | Zakończenie | [[AKT_3/UcieczkaZKur-Nu-Gi-A/Zakończenia/Porażka\|Porażka – ratunek Heliosa]] |
 | Zakończenie | [[AKT_3/UcieczkaZKur-Nu-Gi-A/Zakończenia/Ucieczka\|Ucieczka]] |
+| Następstwa | [[AKT_3/UcieczkaZKur-Nu-Gi-A/Zakończenia/Następstwa\|Następstwa finału]] |
 
 ---
 

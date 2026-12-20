@@ -90,7 +90,16 @@ Oddziały walczą **defensywnie** – ich zadaniem jest utrzymać pozycję, a ni
 ### Akcje specjalne bohaterów
 
 - **Przemieszczenie** – bohater przechodzi do innej lokacji. Jest traktowany tak, jakby w nowej lokacji wykonał akcję **Obrona**.
-- **Szarża** – bohater przechodzi do innej lokacji i może od razu wykonać **dowolną akcję**; jeśli jest to test, otrzymuje **−4** do wyniku.
+- **Szarża** – bohater przechodzi do innej lokacji i wykonuje **test DEX + MIG**. Wynik testu określa, z jakim impetem wpada do walki:
+
+| Wynik | Skutek |
+|---|---|
+| **poniżej 7** | Bohater dociera do lokacji, ale **nie wykonuje akcji** i – w odróżnieniu od Przemieszczenia – **nie korzysta z Obrony**. |
+| **7+** | Bohater może od razu wykonać **dowolną akcję**; jeśli jest to test, otrzymuje **−4** do wyniku. |
+| **13+** | Bohater może od razu wykonać **dowolną akcję bez kary**. |
+| **16+ lub krytyk** | Bohater może od razu wykonać **dowolną akcję**; jeśli jest to test, otrzymuje **+4** do wyniku. |
+
+**Notatka – Szarża a Przemieszczenie**: Przemieszczenie jest **bezpieczne** – bohater zmienia lokację i zajmuje pozycję obronną. Szarża to **ryzyko** – udana daje natychmiastowe działanie (nawet z premią), nieudana zostawia bohatera w nowej lokacji bez akcji i bez osłony.
 
 ---
 

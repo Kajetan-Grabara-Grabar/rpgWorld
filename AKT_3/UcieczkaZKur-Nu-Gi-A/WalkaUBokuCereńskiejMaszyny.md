@@ -4,7 +4,7 @@ Część [[AKT_3/UcieczkaZKur-Nu-Gi-A/BitwaWMiasteczku|Bitwy w miasteczku]] (Wal
 
 ## Opis
 
-Bohaterowie przyłączają się do **cereńskiej machiny bojowej** obsadzonej przez **[[Frakcje/Nefilim|Nefilim]]**. Machina osłania się **polem siłowym** – walka od razu staje się **łatwiejsza**, choć pozostaje **intensywna**.
+Bohaterowie przyłączają się do **cereńskiej machiny bojowej** obsadzonej przez **[[Frakcje/Nefilim|Nefilim]]**. Machinę uruchamia **[[AKT_3/NPCs/CohorsVigilis|Fordo]]**, który pobiegł do niej na początku sceny (zob. [[AKT_3/UcieczkaZKur-Nu-Gi-A/BitwaWMiasteczku#Pomoc z zewnątrz|Bitwa w miasteczku]]). Machina osłania się **polem siłowym** – walka od razu staje się **łatwiejsza**, choć pozostaje **intensywna**.
 
 ## Przebieg
 
@@ -36,6 +36,6 @@ Machina **skręca w stronę [[AKT_2/NPCs/Vesna|Vesny]]**, by osłonić jej rytua
 
 **Notatka – Machina po bitwie**: W zakończeniu [[AKT_3/UcieczkaZKur-Nu-Gi-A/Zakończenia/Ucieczka|Ucieczka]] Nefilim odchodzą **bez machiny**. W zakończeniu [[AKT_3/UcieczkaZKur-Nu-Gi-A/Zakończenia/RytuałUdany|Rytuał udany]] machina – jako magitech – **przestaje działać** razem z całym magitechem w mieście.
 
-**Notatka – Do rozstrzygnięcia**: Czym jest **bardzo duży przeciwnik** walczący z machiną; jak mechanicznie słabnie pole (czy ma własny zegar); kto obsadza machinę (ludzie [[AKT_3/NPCs/CohorsVigilis|Fordo]]?); skąd Nefilim mają **cereńską** maszynę.
+**Notatka – Do rozstrzygnięcia**: Czym jest **bardzo duży przeciwnik** walczący z machiną; jak mechanicznie słabnie pole (czy ma własny zegar); skąd Nefilim mają **cereńską** maszynę.
 
 #akt3 #finał #ścieżka #nefilim #roboczy

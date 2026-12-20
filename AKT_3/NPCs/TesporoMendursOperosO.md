@@ -169,6 +169,7 @@ Poniższa sekcja jest **wiedzą wyłącznie dla MG** i pozostaje w jaskrawej spr
 - **Melikka** to córka Tespora, jedyna osoba poza nim znająca prawdę o zabójstwie Huberta (zob. scena *Ostatnia wola*). Nie wiadomo, ile dokładnie wie ani jak się do tej wiedzy ustosunkowuje – to **żywy depozyt sekretu**, który przetrwa nawet śmierć ojca.
 - Jej istnienie oznacza, że wątku Ceren/Huberta **nie da się uciszyć razem z Tesporem**: jeśli zginie (wariant A), tajemnica ma następczynię; jeśli przeżyje (wariant C), Melikka jest kartą, którą może zagrać albo przeciw której gra.
 - **Hak – kto dotrze do niej pierwszy.** Ci sami gracze w „potrójnym imadle" (Smoczy Jeźdźcy, Nefilim, Pentagram) mają powód szukać Melikki, gdy tylko odkryją, że wie. Dla Suzu, jeśli katana faktycznie ma trafić „Jej" = do córki, odnalezienie Melikki może być osobistą misją domykającą relację z mistrzem.
+- **Stosunek do Suzu.** Tesporo bez przerwy **porównywał Melikkę do Suzu** – dla córki Suzu jest **niedoścignionym ideałem** i obiektem **zawiści**. Jeśli Tesporo zginie, Melikka **obwinia Suzu** i szuka zemsty, choć **zabicie Suzu** uważa za przekroczenie granicy wyznaczonej przez ojca (zob. [[AKT_3/UcieczkaZKur-Nu-Gi-A/Zakończenia/Następstwa|Następstwa finału Aktu 3]]).
 - **Otwarte:** tożsamość, wiek, miejsce pobytu i lojalność Melikki – oraz to, czy zna też prawdę o nieobecności ojca podczas upadku Ceren, czy tylko o samym zabójstwie.
 
 **Potrójne imadło.** Trzy strony ciągną go jednocześnie i żadna nie chce mu zrobić krzywdy:

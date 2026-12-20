@@ -4,21 +4,49 @@
     "type": "split",
     "children": [
       {
-        "id": "aaa45e67edeb23f6",
+        "id": "c437288a2eef5cd3",
         "type": "tabs",
         "children": [
           {
-            "id": "17f23aa1d5c74635",
+            "id": "0bab68a97297b11f",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "AKT_3/LosoweSpotkania/DomPrzyUroczysku.md",
+                "file": "AKT_4/Lokacje/Esmir.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "DomPrzyUroczysku"
+              "title": "Esmir"
+            }
+          },
+          {
+            "id": "c14d03ecf40b7ad3",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "AKT_2/LosoweSpotkania/CohorsCorvi.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "CohorsCorvi"
+            }
+          },
+          {
+            "id": "b6b4fc1d0178377c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "AKT_3/Sesja8/Sesja8.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Sesja8"
             }
           }
         ]
@@ -42,7 +70,7 @@
               "state": {
                 "sortOrder": "alphabetical",
                 "autoReveal": false,
-                "showSearch": false,
+                "showSearch": true,
                 "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
@@ -55,7 +83,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "DomPrzyUroczysku.",
+                "query": "Tesporo",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -76,8 +104,7 @@
               "title": "Bookmarks"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -186,44 +213,47 @@
       "bases:Create new base": false
     }
   },
-  "active": "17f23aa1d5c74635",
+  "active": "0bab68a97297b11f",
   "lastOpenFiles": [
-    "AKT_3/Lokacje/TrzyWejściaKur-Nu-Gi-A.md",
-    "AKT_3/LosoweSpotkania/DomPrzyUroczysku.md",
-    "AKT_2/LosoweSpotkania/CohorsCorvi.md",
-    "AKT_3/LosoweSpotkania/UroczyskoMorkai.md",
-    "AKT_3/NPCs/CohorsVigilis.md",
-    "AKT_3/LosoweSpotkania/Kur-Nu-Gi-A/LaboratoriumFordo.md",
-    "AKT_3/LosoweSpotkania/Kur-Nu-Gi-A/BankietULadyVesny.md",
-    "AKT_3/NPCs/WyprawaLadyVesny.md",
-    "Frakcje/Nefilim.md",
+    "AKT_4/Frakcje/podgórskieKoczkodany.md",
+    "AKT_4/Lokacje/Esmir.md",
+    "AKT_4/Lokacje",
+    "AKT_3/UcieczkaZKur-Nu-Gi-A/MapaFinału.canvas",
+    "AKT_3/UcieczkaZKur-Nu-Gi-A/Zakończenia/RytuałUdany.md",
     "AKT_3/UcieczkaZKur-Nu-Gi-A/WariantA_RytuałVesny.md",
-    "AKT_3/UcieczkaZKur-Nu-Gi-A/UcieczkaZKur-Nu-Gi-A.md",
-    "AKT_3/Przedmioty/DrugaWiadomośćOdSłowika.md",
+    "AKT_3/UcieczkaZKur-Nu-Gi-A/BitwaWMiasteczku.md",
+    "AKT_3/UcieczkaZKur-Nu-Gi-A/Zakończenia/Następstwa.md",
+    "AKT_3/UcieczkaZKur-Nu-Gi-A/ŚcieżkaUcieczki.md",
+    "AKT_4/Frakcje/Najemnicy.md",
+    "AKT_3/LosoweSpotkania/Kur-Nu-Gi-A/BitwaOPodziemneMiasto.md",
+    "AKT_2/LosoweSpotkania/CohorsCorvi.md",
+    "AKT_3/Sesja8/Sesja8.md",
+    "AKT_4/Frakcje/SyrenyTunelowe.md",
+    "AKT_4/Frakcje/Skarabeusze.md",
+    "AKT_4/Frakcje/PentagramWCeren.md",
+    "AKT_4/Frakcje/NefilimWCeren.md",
+    "AKT_4/Frakcje/NajeźdźcyZŻelaznegoMiasta.md",
+    "AKT_4/Ceren/Ceren.md",
+    "AKT_4/Ceren/MapaCeren.svg",
+    "AKT_4/Frakcje/Pentagram.md",
+    "AKT_4/Frakcje/UczeniLadyVesny.md",
+    "AKT_4/Frakcje/Nefilim.md",
+    "AKT_4/Wprowadzenie.md",
+    "AKT_4/Frakcje",
+    "AKT_4/Ceren",
+    "KronikaDrużyny.md",
+    "2026-12-17.md",
+    "2026-12-12.md",
+    "CLAUDE.md",
+    "AKT_3/LosoweSpotkania/DomPrzyUroczysku.md",
+    "AKT_4",
+    "AKT_3/UcieczkaZKur-Nu-Gi-A/Zakończenia",
+    "Untitled 1.canvas",
+    "AKT_3/Sesja8",
+    "Untitled.canvas",
     "AKT_3/UcieczkaZKur-Nu-Gi-A",
-    "AKT_3/Sesja7.5/StreszczenieDlaGracza.md",
-    "AKT_3/Sesja7.5/Sesja7.5.md",
-    "AKT_3/Lokacje/MiasteczkoNadBiblioteką.md",
-    "AKT_3/Lokacje/ZagrzybiałaKrypta.md",
-    "AKT_3/LosoweSpotkania/Kur-Nu-Gi-A/ReiverZCohorsMortis.md",
-    "AKT_3/Sesja7.5/MisjaPenymura.md",
-    "AKT_2/LosoweSpotkania/SpotkanieZeSłowikiem.md",
-    "Technologia/PolaOchronne.md",
-    "AKT_3/Przedmioty/ArcheomagitechZTamarat.md",
-    "AKT_3/NPCs/SmoczyJeźdźcy.md",
-    "Frakcje/RycerzeZakonuRóży.md",
-    "AKT_2/LosoweSpotkania/PomnikHuberta.md",
-    "AKT_3/NPCs/TesporoMendursOperosO.md",
-    "AKT_3/NPCs/KorsarzeZTępejGóry.md",
     "AKT_3/Sesja7.5",
     "AKT_3/Sesja7",
-    "Untitled.base",
-    "Untitled.canvas",
-    "AKT_3/Wprowadzenie.md.tmp.4441.150f8ed46163",
-    "AKT_3/LosoweSpotkania/Kur-Nu-Gi-A",
-    "AKT_3/LosoweSpotkania",
-    "KronikaDrużyny.md.tmp.3986.803dfa7f1322",
-    "AKT_3/Sesja6",
-    "AKT_3/Przedmioty"
+    "Untitled.base"
   ]
 }

@@ -16,15 +16,19 @@ Mimo ratunku to **ogromna strata**.
 
 ## Los postaci
 
-| Postać | Los |
-|---|---|
-| **[[AKT_2/NPCs/Vesna\|Vesna]]** | **Ginie.** |
-| **Księżniczka** | **Zaginiona.** Nikt nie wie, co się z nią stało. |
-| **Człowiek Vesny** | Do rozstrzygnięcia. |
-| **[[AKT_3/NPCs/TesporoMendursOperosO\|Tesporo]]** | Nie ginie cicho i bez znaczenia – **traci obie nogi** i zostaje kaleką w szpitalu. |
-| **Melikka** | Rusza na **poszukiwanie skarbów**, by zebrać pieniądze na **protezy nóg** ojca. |
+| Postać                                            | Los                                                                                                                                                                                        |
+| ------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| **[[AKT_2/NPCs/Vesna\|Vesna]]**                   | **Ginie.**                                                                                                                                                                                 |
+| **Księżniczka**                                   | **Zaginiona.** Nikt nie wie, co się z nią stało.                                                                                                                                           |
+| **Ludzie Vesny**                                  | **Giną razem z Vesną.**                                                                                                                                                                    |
+| **[[AKT_2/NPCs/GrupaBarona\|Baron Velaren]]**     | **Ginie** – nawet jeśli przeżył bitwę w podziemiach, porażki bohaterów nie da się przeżyć. |
+| **[[AKT_3/NPCs/TesporoMendursOperosO\|Tesporo]]** | Nie ginie cicho i bez znaczenia – **traci obie nogi** i zostaje kaleką w szpitalu.                                                                                                         |
+| **Melikka**                                       | Rusza na **poszukiwanie skarbów**, by zebrać pieniądze na **protezy nóg** ojca.                                                                                                            |
+| **[[Frakcje/Nefilim\|Nefilim]]**                  | **Przeżywają** – są twardzi i wychodzą cało praktycznie z każdego zakończenia.                                                                                                             |
 
 ## Haki na Akt 4
+
+Zob. też [[AKT_3/UcieczkaZKur-Nu-Gi-A/Zakończenia/Następstwa|Następstwa finału]].
 
 - **Ekipa poszukiwawcza z [[AKT_2/Lokacje/Kis-Amira|Kis-Amiry]]** szuka księżniczki i może zapuścić się do upadłego miasta. Jej **ojciec** może dowiedzieć się o wszystkim dopiero po **tygodniach lub miesiącach**.
 - **Melikka** poluje na skarby, by opłacić protezy Tespora.

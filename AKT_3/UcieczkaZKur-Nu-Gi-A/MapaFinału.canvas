@@ -1,221 +1,33 @@
 {
-	"nodes": [
-		{
-			"id": "podziemia",
-			"type": "file",
-			"file": "AKT_3/LosoweSpotkania/Kur-Nu-Gi-A/BitwaOPodziemneMiasto.md",
-			"x": -220,
-			"y": -900,
-			"width": 440,
-			"height": 320
-		},
-		{
-			"id": "stan",
-			"type": "text",
-			"text": "## Stan po podziemiach\n\n- **Baron żyje** → start z baronem\n- **Baron zginął, Ejdolon żyje** → wolni, bez barona\n- **Obaj zginęli** → start w klatce",
-			"x": 400,
-			"y": -860,
-			"width": 380,
-			"height": 240,
-			"color": "4"
-		},
-		{
-			"id": "miasteczko",
-			"type": "file",
-			"file": "AKT_3/UcieczkaZKur-Nu-Gi-A/BitwaWMiasteczku.md",
-			"x": -220,
-			"y": -450,
-			"width": 440,
-			"height": 320
-		},
-		{
-			"id": "opis1",
-			"type": "text",
-			"text": "**Sen → Przebudzenie (Fordo, Reiver) → Walka 1: opętana towarzyszka → Walka 2: trzy ścieżki**",
-			"x": 400,
-			"y": -400,
-			"width": 380,
-			"height": 180,
-			"color": "4"
-		},
-		{
-			"id": "ucieczka",
-			"type": "file",
-			"file": "AKT_3/UcieczkaZKur-Nu-Gi-A/ŚcieżkaUcieczki.md",
-			"x": -900,
-			"y": 0,
-			"width": 440,
-			"height": 320
-		},
-		{
-			"id": "maszyna",
-			"type": "file",
-			"file": "AKT_3/UcieczkaZKur-Nu-Gi-A/WalkaUBokuCereńskiejMaszyny.md",
-			"x": -220,
-			"y": 0,
-			"width": 440,
-			"height": 320
-		},
-		{
-			"id": "rytual",
-			"type": "file",
-			"file": "AKT_3/UcieczkaZKur-Nu-Gi-A/WariantA_RytuałVesny.md",
-			"x": 460,
-			"y": 0,
-			"width": 440,
-			"height": 320
-		},
-		{
-			"id": "z_ucieczka",
-			"type": "file",
-			"file": "AKT_3/UcieczkaZKur-Nu-Gi-A/Zakończenia/Ucieczka.md",
-			"x": -900,
-			"y": 480,
-			"width": 440,
-			"height": 320,
-			"color": "3"
-		},
-		{
-			"id": "z_porazka",
-			"type": "file",
-			"file": "AKT_3/UcieczkaZKur-Nu-Gi-A/Zakończenia/Porażka.md",
-			"x": -220,
-			"y": 480,
-			"width": 440,
-			"height": 320,
-			"color": "1"
-		},
-		{
-			"id": "z_rytual",
-			"type": "file",
-			"file": "AKT_3/UcieczkaZKur-Nu-Gi-A/Zakończenia/RytuałUdany.md",
-			"x": 460,
-			"y": 480,
-			"width": 440,
-			"height": 320,
-			"color": "4"
-		},
-		{
-			"id": "akt4",
-			"type": "text",
-			"text": "# Akt 4\nEksploracja upadłego miasta",
-			"x": -220,
-			"y": 960,
-			"width": 440,
-			"height": 140,
-			"color": "6"
-		}
+	"nodes":[
+		{"id":"podziemia","type":"file","file":"AKT_3/LosoweSpotkania/Kur-Nu-Gi-A/BitwaOPodziemneMiasto.md","x":-220,"y":-900,"width":440,"height":320},
+		{"id":"stan","type":"text","text":"## Stan po podziemiach\n\n- **Baron żyje** → start z baronem\n- **Baron zginął, Ejdolon żyje** → wolni, bez barona\n- **Obaj zginęli** → start w klatce","x":400,"y":-860,"width":380,"height":240,"color":"4"},
+		{"id":"miasteczko","type":"file","file":"AKT_3/UcieczkaZKur-Nu-Gi-A/BitwaWMiasteczku.md","x":-220,"y":-450,"width":440,"height":320},
+		{"id":"opis1","type":"text","text":"**Sen → Przebudzenie (Fordo, Reiver) → Walka 1: opętana towarzyszka → Walka 2: trzy ścieżki**","x":400,"y":-400,"width":380,"height":180,"color":"4"},
+		{"id":"ucieczka","type":"file","file":"AKT_3/UcieczkaZKur-Nu-Gi-A/ŚcieżkaUcieczki.md","x":-900,"y":0,"width":440,"height":320},
+		{"id":"maszyna","type":"file","file":"AKT_3/UcieczkaZKur-Nu-Gi-A/WalkaUBokuCereńskiejMaszyny.md","x":-220,"y":0,"width":440,"height":320},
+		{"id":"rytual","type":"file","file":"AKT_3/UcieczkaZKur-Nu-Gi-A/WariantA_RytuałVesny.md","x":460,"y":0,"width":440,"height":320},
+		{"id":"z_ucieczka","type":"file","file":"AKT_3/UcieczkaZKur-Nu-Gi-A/Zakończenia/Ucieczka.md","x":-900,"y":480,"width":440,"height":320,"color":"3"},
+		{"id":"z_porazka","type":"file","file":"AKT_3/UcieczkaZKur-Nu-Gi-A/Zakończenia/Porażka.md","x":-220,"y":480,"width":440,"height":320,"color":"1"},
+		{"id":"z_rytual","type":"file","file":"AKT_3/UcieczkaZKur-Nu-Gi-A/Zakończenia/RytuałUdany.md","x":460,"y":480,"width":440,"height":320,"color":"4"},
+		{"id":"akt4","type":"text","text":"# Akt 4\nEksploracja upadłego miasta","x":-220,"y":1440,"width":440,"height":140,"color":"6"},
+		{"id":"nastepstwa","type":"file","file":"AKT_3/UcieczkaZKur-Nu-Gi-A/Zakończenia/Następstwa.md","x":-220,"y":960,"width":440,"height":360,"color":"5"}
 	],
-	"edges": [
-		{
-			"id": "e1",
-			"fromNode": "podziemia",
-			"fromSide": "bottom",
-			"toNode": "miasteczko",
-			"toSide": "top"
-		},
-		{
-			"id": "e1b",
-			"fromNode": "stan",
-			"fromSide": "bottom",
-			"toNode": "miasteczko",
-			"toSide": "right"
-		},
-		{
-			"id": "e2",
-			"fromNode": "miasteczko",
-			"fromSide": "bottom",
-			"toNode": "ucieczka",
-			"toSide": "top",
-			"label": "Ścieżka 1"
-		},
-		{
-			"id": "e3",
-			"fromNode": "miasteczko",
-			"fromSide": "bottom",
-			"toNode": "maszyna",
-			"toSide": "top",
-			"label": "Ścieżka 2"
-		},
-		{
-			"id": "e4",
-			"fromNode": "miasteczko",
-			"fromSide": "bottom",
-			"toNode": "rytual",
-			"toSide": "top",
-			"label": "Ścieżka 3 (zegar 4/12)"
-		},
-		{
-			"id": "e5",
-			"fromNode": "maszyna",
-			"fromSide": "right",
-			"toNode": "rytual",
-			"toSide": "left",
-			"label": "zegar 8/12"
-		},
-		{
-			"id": "e6",
-			"fromNode": "ucieczka",
-			"fromSide": "bottom",
-			"toNode": "z_ucieczka",
-			"toSide": "top",
-			"label": "zegar 12/12"
-		},
-		{
-			"id": "e7",
-			"fromNode": "rytual",
-			"fromSide": "bottom",
-			"toNode": "z_rytual",
-			"toSide": "top",
-			"label": "rytuał przerwany"
-		},
-		{
-			"id": "e8",
-			"fromNode": "ucieczka",
-			"fromSide": "bottom",
-			"toNode": "z_porazka",
-			"toSide": "top",
-			"label": "wszyscy padli",
-			"color": "1"
-		},
-		{
-			"id": "e9",
-			"fromNode": "maszyna",
-			"fromSide": "bottom",
-			"toNode": "z_porazka",
-			"toSide": "top",
-			"label": "wszyscy padli",
-			"color": "1"
-		},
-		{
-			"id": "e10",
-			"fromNode": "rytual",
-			"fromSide": "bottom",
-			"toNode": "z_porazka",
-			"toSide": "top",
-			"label": "wszyscy padli",
-			"color": "1"
-		},
-		{
-			"id": "e11",
-			"fromNode": "z_ucieczka",
-			"fromSide": "bottom",
-			"toNode": "akt4",
-			"toSide": "top"
-		},
-		{
-			"id": "e12",
-			"fromNode": "z_porazka",
-			"fromSide": "bottom",
-			"toNode": "akt4",
-			"toSide": "top"
-		},
-		{
-			"id": "e13",
-			"fromNode": "z_rytual",
-			"fromSide": "bottom",
-			"toNode": "akt4",
-			"toSide": "top"
-		}
+	"edges":[
+		{"id":"e1","fromNode":"podziemia","fromSide":"bottom","toNode":"miasteczko","toSide":"top"},
+		{"id":"e1b","fromNode":"stan","fromSide":"bottom","toNode":"miasteczko","toSide":"right"},
+		{"id":"e2","fromNode":"miasteczko","fromSide":"bottom","toNode":"ucieczka","toSide":"top","label":"Ścieżka 1"},
+		{"id":"e3","fromNode":"miasteczko","fromSide":"bottom","toNode":"maszyna","toSide":"top","label":"Ścieżka 2"},
+		{"id":"e4","fromNode":"miasteczko","fromSide":"bottom","toNode":"rytual","toSide":"top","label":"Ścieżka 3 (zegar 4/12)"},
+		{"id":"e5","fromNode":"maszyna","fromSide":"right","toNode":"rytual","toSide":"left","label":"zegar 8/12"},
+		{"id":"e6","fromNode":"ucieczka","fromSide":"bottom","toNode":"z_ucieczka","toSide":"top","label":"zegar 12/12"},
+		{"id":"e7","fromNode":"rytual","fromSide":"bottom","toNode":"z_rytual","toSide":"top","label":"rytuał przerwany"},
+		{"id":"e8","fromNode":"ucieczka","fromSide":"bottom","toNode":"z_porazka","toSide":"top","label":"wszyscy padli","color":"1"},
+		{"id":"e9","fromNode":"maszyna","fromSide":"bottom","toNode":"z_porazka","toSide":"top","label":"wszyscy padli","color":"1"},
+		{"id":"e10","fromNode":"rytual","fromSide":"bottom","toNode":"z_porazka","toSide":"top","label":"wszyscy padli","color":"1"},
+		{"id":"e11","fromNode":"z_ucieczka","fromSide":"bottom","toNode":"nastepstwa","toSide":"top"},
+		{"id":"e12","fromNode":"z_porazka","fromSide":"bottom","toNode":"nastepstwa","toSide":"top"},
+		{"id":"e13","fromNode":"z_rytual","fromSide":"bottom","toNode":"nastepstwa","toSide":"top"},
+		{"id":"e14","fromNode":"nastepstwa","fromSide":"bottom","toNode":"akt4","toSide":"top"}
 	]
 }

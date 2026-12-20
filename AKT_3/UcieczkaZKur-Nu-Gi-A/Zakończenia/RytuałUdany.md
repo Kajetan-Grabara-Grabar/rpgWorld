@@ -16,15 +16,19 @@ Bohaterowie bronią rytuału, aż **zegar Vesny zostanie zapełniony** (12/12), 
 
 ## Los postaci
 
-| Postać | Los |
-|---|---|
-| **[[AKT_2/NPCs/Vesna\|Vesna]]** | **Przeżywa okaleczona** i organizuje **nową wyprawę** – **albo ginie** (decyzja MG). |
-| **Księżniczka** | Przeżywa, wraca do **[[AKT_2/Lokacje/Kis-Amira\|Kis-Amiry]]** i w **Akcie 4** towarzyszy bohaterom. |
-| **Człowiek Vesny** | Przeżywa i **słucha rozkazów księżniczki**. |
-| **[[AKT_3/NPCs/TesporoMendursOperosO\|Tesporo]]** | Do rozstrzygnięcia. |
-| **[[Frakcje/Nefilim\|Nefilim]]** | Do rozstrzygnięcia. |
+| Postać                                            | Los                                                                                  |
+| ------------------------------------------------- | ------------------------------------------------------------------------------------ |
+| **[[AKT_2/NPCs/Vesna\|Vesna]]**                   | **Przeżywa okaleczona** i organizuje **nową wyprawę** – **albo ginie** (decyzja MG). |
+| **Księżniczka**                                   | Przeżywa, wraca do **[[AKT_2/Lokacje/Kis-Amira\|Kis-Amiry]]**                        |
+| **Ludzie Vesny**                                  | Przeżywają i **słuchają rozkazów księżniczki**.                                      |
+| **[[AKT_2/NPCs/GrupaBarona\|Baron Velaren]]** | Jeśli przeżył bitwę w podziemiach (zob. [[AKT_3/LosoweSpotkania/Kur-Nu-Gi-A/BitwaOPodziemneMiasto#Lokacja 2 – Baron kontra weteran z tarczą\|Lokacja 2 bitwy w podziemiach]]), **przeżywa**. |
+| **[[AKT_3/NPCs/TesporoMendursOperosO\|Tesporo]]** | **Przeżywa** i podróżuje z bohaterami **aż do pierwszego rozstania**. |
+| **[[Frakcje/Nefilim\|Nefilim]]**                  | **Przeżywają** – są twardzi i wychodzą cało praktycznie z każdego zakończenia. |
+|                                                   |                                                                                      |
 
 ## Haki na Akt 4
+
+Zob. też [[AKT_3/UcieczkaZKur-Nu-Gi-A/Zakończenia/Następstwa|Następstwa finału]].
 
 - Księżniczka dołącza do bohaterów w wyprawie do **upadłego miasta**.
 - Vesna (jeśli przeżyła) organizuje nową wyprawę.
@@ -33,6 +37,6 @@ Bohaterowie bronią rytuału, aż **zegar Vesny zostanie zapełniony** (12/12), 
 
 ## Notatki dla Mistrza Gry
 
-**Notatka – Do rozstrzygnięcia**: Co przenosi bohaterów do lasu; los Tespora i Nefilim w tym zakończeniu; od czego zależy, czy Vesna przeżyje.
+**Notatka – Do rozstrzygnięcia**: Co przenosi bohaterów do lasu; od czego zależy, czy Vesna przeżyje; kiedy i dlaczego Tesporo rozstaje się z bohaterami.
 
 #akt3 #finał #zakończenie #roboczy
