@@ -30,6 +30,7 @@ Cały akt rozgrywa się w **[[AKT_4/Ceren/Ceren|Ceren]]** – niegdyś wielkim m
 - **Klucze do pałacu**: elementy dostępu rozproszone po mieście (pieczęcie gildii, kody osłon, stare mapy w archiwach szkolnych).
 - **Tropy, które się sumują**: notatki w szkołach i sklepach stopniowo odsłaniają, **jak upadło Ceren** – docierając do biblioteki, gracze znają już połowę prawdy.
 - **Finał**: wszystkie frakcje zbiegają się w **bibliotece pod zrujnowanym pałacem**.
+- **Rajdy**: 30 miejsc do przeszukania – [[AKT_4/Rajdy/RajdyMG|lista MG]], [[AKT_4/Rajdy/RajdyDlaGraczy|lista dla graczy]], [[AKT_4/Rajdy/RajdyZasady|zasady i rzuty]].
 
 ---
 

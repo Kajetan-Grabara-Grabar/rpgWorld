@@ -53,6 +53,10 @@ W Esmirze zatrzymuje się **jeden stały okręt** – **mały statek**, który p
 
 Pełny cykl trwa **od jednego do trzech miesięcy**, zależnie od warunków i zleceń.
 
+## Biblioteka
+
+W dawnym spichlerzu działa **[[AKT_4/Lokacje/BibliotekaWEsmirze|niewielka biblioteka]]**, otwarta dla każdego. Prowadzi ją **Dobromiła Skiba**. Księgozbiór to głównie stare powieści przygodowe, a jedną z półek zasłania **kotara**.
+
 ---
 
 ## Notatki dla Mistrza Gry
